@@ -1,0 +1,8 @@
+.env
+AGENTS.md
+__pycache__/
+*.py[cod]
+.venv/
+data/
+*.db
+*.xlsx
